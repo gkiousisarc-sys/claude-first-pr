@@ -2,7 +2,7 @@
 
 A small utility for greeting users from the command line.
 
-## Usege
+## Usage
 
 ```bash
 python greet.py Alice
@@ -11,4 +11,4 @@ python greet.py Alice
 ## Features
 
 - Greet a user by name
-- Supports custum messages
+- Supports custom messages
